@@ -1,15 +1,1 @@
-import importlib.metadata as md
 
-packages = [
-    "pandas",
-    "numpy",
-    "scipy",
-    "scikit-learn",
-    "matplotlib",
-]
-
-lines = [f"{p}=={md.version(p)}" for p in packages]
-with open("requirements.txt", "w") as f:
-    f.write("\n".join(lines) + "\n")
-
-print("\n".join(lines))
